@@ -1,7 +1,7 @@
 ## Betzabeth Querales
 
 **Junior Data Analyst · Data Quality & Validation · AI Data Evaluation**  
-Granada, Spain · Open to remote work · [LinkedIn](https://www.linkedin.com/in/betzabeth-querales)
+Barcelona, Spain · Open to on-site, hybrid or remote work · [LinkedIn](https://www.linkedin.com/in/betzabeth-querales)
 
 I find where data and metrics mislead, before someone makes a decision with them.
 
@@ -16,7 +16,7 @@ MSc Data Analytics (VIU, 2026) · SQL · Python · pandas · scikit-learn · Pow
 ---
 
 **Analista de datos junior · Calidad y validación de datos · Evaluación de datos de IA**  
-Granada, España · Disponible en remoto
+Barcelona, España · Disponible en presencial, híbrido o remoto
 
 Encuentro dónde engañan los datos y las métricas, antes de que alguien tome una decisión con ellos.  
 Cada proyecto tiene su versión completa en español.
